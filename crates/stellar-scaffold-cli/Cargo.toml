@@ -80,7 +80,7 @@ walkdir = "2.3"
 uuid = { features = ["v4"], version = "1.18.1" }
 stellar-scaffold-test = { path = "../stellar-scaffold-test" }
 tempfile = "3.23"
-mockito = "0.31"
+mockito = "1.7"
 
 [build-dependencies]
 crate-git-revision = "0.0.6"
